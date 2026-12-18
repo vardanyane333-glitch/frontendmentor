@@ -193,9 +193,22 @@
     opacity: 0;
     transform: translate(-50%, -5px);
   }
+
   to {
     opacity: 1;
     transform: translate(-50%, 0);
+  }
+}
+
+@keyframes mobileMenuEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
@@ -285,8 +298,10 @@
   }
 
   .mobileNavigation {
+    animation: mobileMenuEnter 180ms ease-out both;
     display: flex;
     flex-direction: column;
+    transform-origin: top;
     width: 100%;
   }
 
@@ -362,10 +377,6 @@
     height: 16px;
     width: 16px;
   }
-
-  .mobileNavigation .chevronOpen {
-    transform: rotate(0);
-  }
 }
 
 @media (max-width: 420px) {
@@ -377,5 +388,15 @@
     font-size: 10px;
     min-height: 36px;
     padding: 0 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chevron {
+    transition: none;
+  }
+
+  .mobileNavigation {
+    animation: none;
   }
 }
