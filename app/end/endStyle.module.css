@@ -1,0 +1,385 @@
+.footer {
+  background: #fff;
+  color: #111;
+  width: 100%;
+}
+
+.footerContent {
+  margin: 0 auto;
+  max-width: 1920px;
+  padding: 56px 3.65% 58px;
+}
+
+.topRow {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  min-height: 48px;
+}
+
+.logo {
+  display: inline-flex;
+  flex: 0 0 auto;
+  text-decoration: none;
+}
+
+.logo img {
+  display: block;
+  height: auto;
+  max-width: 220px;
+  width: 100%;
+}
+
+.socialLinks {
+  align-items: center;
+  color: #00b8d4;
+  display: flex;
+  gap: 30px;
+}
+
+.socialLinks a {
+  align-items: center;
+  color: inherit;
+  display: inline-flex;
+  font-size: 24px;
+  justify-content: center;
+  transition:
+    color 160ms ease,
+    transform 160ms ease;
+}
+
+.socialLinks a:hover {
+  color: #3e54a3;
+  transform: translateY(-2px);
+}
+
+.mainContent {
+  display: grid;
+  gap: 5%;
+  grid-template-columns: minmax(340px, 0.9fr) minmax(0, 2fr);
+  margin-top: 54px;
+}
+
+.subscribeSection h2 {
+  color: #3e54a3;
+  font-size: 24px;
+  font-weight: 400;
+  margin: 0 0 12px;
+}
+
+.subscribeSection p {
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 0 0 20px;
+  max-width: 500px;
+}
+
+.subscribeForm {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+}
+
+.subscribeForm input {
+  border: 1px solid #dedede;
+  border-radius: 5px;
+  color: #111;
+  flex: 1 1 260px;
+  font: inherit;
+  font-size: 16px;
+  min-width: 0;
+  padding: 10px 12px;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.subscribeForm input::placeholder {
+  color: #777;
+  opacity: 1;
+}
+
+.subscribeForm input:focus-visible {
+  border-color: #3e54a3;
+  box-shadow: 0 0 0 3px rgb(62 84 163 / 15%);
+  outline: none;
+}
+
+.subscribeForm button {
+  background: #ed174c;
+  border: 0;
+  border-radius: 999px;
+  color: #fff;
+  cursor: pointer;
+  flex: 0 0 auto;
+  font: italic 800 16px Arial, Helvetica, sans-serif;
+  letter-spacing: 0.3px;
+  min-height: 50px;
+  padding: 0 30px;
+  text-transform: uppercase;
+  transition:
+    background-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+.subscribeForm button:hover {
+  background: #c8103d;
+  box-shadow: 0 5px 12px rgb(200 16 61 / 20%);
+  transform: translateY(-1px);
+}
+
+.subscribeForm button:active {
+  transform: translateY(0);
+}
+
+.footerNavigation {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.linkGroup h3 {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  margin: 0 0 18px;
+  text-transform: uppercase;
+}
+
+.linkGroup ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkGroup li + li {
+  margin-top: 9px;
+}
+
+.linkGroup a,
+.legalLinks a,
+.bottomBar p {
+  color: #737373;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.linkGroup a,
+.legalLinks a {
+  transition:
+    color 150ms ease,
+    text-decoration-color 150ms ease;
+}
+
+.linkGroup a:hover,
+.legalLinks a:hover {
+  color: #3e54a3;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.bottomBar {
+  align-items: center;
+  border-top: 1px solid #dedede;
+  display: flex;
+  justify-content: space-between;
+  min-height: 60px;
+  padding: 0 3.65%;
+}
+
+.bottomBar p {
+  margin: 0;
+}
+
+.legalLinks {
+  align-items: center;
+  display: flex;
+  gap: 24px;
+}
+
+.legalLinks a {
+  white-space: nowrap;
+}
+
+.visuallyHidden {
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+@media (max-width: 1200px) {
+  .footerContent {
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+
+  .mainContent {
+    gap: 4%;
+    grid-template-columns: minmax(300px, 0.85fr) minmax(0, 2fr);
+  }
+
+  .footerNavigation {
+    gap: 18px;
+  }
+
+  .linkGroup h3 {
+    font-size: 15px;
+  }
+
+  .linkGroup a,
+  .legalLinks a,
+  .bottomBar p {
+    font-size: 15px;
+  }
+
+  .subscribeForm {
+    gap: 12px;
+  }
+
+  .subscribeForm button {
+    padding: 0 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .footerContent {
+    padding-bottom: 44px;
+    padding-top: 42px;
+  }
+
+  .mainContent {
+    gap: 40px;
+    grid-template-columns: 1fr;
+    margin-top: 42px;
+  }
+
+  .subscribeSection p {
+    max-width: 560px;
+  }
+
+  .footerNavigation {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 32px;
+  }
+
+  .bottomBar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    justify-content: center;
+    padding: 16px 4%;
+  }
+
+  .legalLinks {
+    flex-wrap: wrap;
+    gap: 10px 20px;
+  }
+}
+
+@media (max-width: 520px) {
+  .footerContent {
+    padding: 32px 20px 36px;
+  }
+
+  .topRow {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .logo img {
+    max-width: 200px;
+  }
+
+  .socialLinks {
+    gap: 24px;
+  }
+
+  .socialLinks a {
+    font-size: 22px;
+  }
+
+  .mainContent {
+    gap: 34px;
+    margin-top: 36px;
+  }
+
+  .subscribeSection h2 {
+    font-size: 21px;
+  }
+
+  .subscribeSection p {
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+
+  .subscribeForm {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .subscribeForm input,
+  .subscribeForm button {
+    flex: auto;
+    width: 100%;
+  }
+
+  .subscribeForm input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .subscribeForm button {
+    font-size: 14px;
+    min-height: 44px;
+  }
+
+  .footerNavigation {
+    column-gap: 16px;
+    row-gap: 28px;
+  }
+
+  .linkGroup h3 {
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    margin-bottom: 13px;
+  }
+
+  .linkGroup a {
+    font-size: 14px;
+  }
+
+  .linkGroup li + li {
+    margin-top: 8px;
+  }
+
+  .bottomBar {
+    padding: 16px 20px;
+  }
+
+  .bottomBar p,
+  .legalLinks a {
+    font-size: 13px;
+  }
+
+  .legalLinks {
+    gap: 8px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer *,
+  .footer *::before,
+  .footer *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
