@@ -1,0 +1,338 @@
+.page {
+  width: 100%;
+  min-height: 520px;
+  padding: 32px clamp(16px, 3vw, 54px);
+  background: #fff;
+}
+
+/* Empty state */
+
+.emptyState {
+  display: flex;
+  width: min(100%, 700px);
+  min-height: 340px;
+  margin: 40px auto;
+  padding: 48px 32px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e1e1e1;
+  border-radius: 16px;
+  background: #f7f7f8;
+  text-align: center;
+}
+
+.icon {
+  display: grid;
+  width: 68px;
+  height: 68px;
+  margin-bottom: 22px;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff;
+  color: #64748b;
+  font-size: 38px;
+}
+
+.title {
+  margin: 0;
+  color: #172033;
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.description {
+  max-width: 460px;
+  margin: 14px 0 28px;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.retryButton {
+  display: inline-flex;
+  min-height: 52px;
+  padding: 0 28px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 999px;
+  background: #ed174c;
+  color: #fff;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 160ms ease,
+    transform 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.retryButton:hover {
+  transform: translateY(-2px);
+  background: #d91142;
+  box-shadow: 0 7px 18px rgb(237 23 76 / 20%);
+}
+
+.retryButton:active {
+  transform: translateY(0);
+}
+
+.retryButton:focus-visible {
+  outline: 3px solid #172033;
+  outline-offset: 4px;
+}
+
+.buttonIcon {
+  font-size: 22px;
+  transition: transform 500ms ease;
+}
+
+.retryButton:hover .buttonIcon {
+  transform: rotate(180deg);
+}
+
+/* Skeleton challenge cards */
+
+.skeletonGrid {
+  display: grid;
+  width: min(100%, 1800px);
+  margin: 0 auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 42px 20px;
+}
+
+.skeletonCard {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e2e2e2;
+  border-radius: 20px;
+  background: #fff;
+  animation: cardEnter 400ms ease both;
+}
+
+.skeletonPreview {
+  position: relative;
+  overflow: hidden;
+  padding: 18px 18px 0;
+  background: #f3f3f3;
+}
+
+.skeletonBlock {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #e2e2e2;
+}
+
+.skeletonBlock::after {
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgb(255 255 255 / 55%) 50%,
+    transparent 100%
+  );
+  animation: shimmer 1.35s ease-in-out infinite;
+  content: "";
+}
+
+.skeletonImage {
+  width: 100%;
+  aspect-ratio: 1.34;
+  border-radius: 10px 10px 0 0;
+  background: #ccc;
+}
+
+.skeletonBadges {
+  position: absolute;
+  top: 20px;
+  right: 28px;
+  display: flex;
+  gap: 12px;
+}
+
+.skeletonBadge {
+  width: 112px;
+  height: 34px;
+  border-radius: 20px;
+  background: #d7d7d7;
+}
+
+.productBadge {
+  width: 136px;
+}
+
+.skeletonContent {
+  padding: 32px 36px 40px;
+}
+
+.skeletonTitle {
+  width: 60%;
+  height: 30px;
+  margin-bottom: 20px;
+}
+
+.skeletonMeta {
+  display: flex;
+  min-height: 34px;
+  margin-bottom: 22px;
+  align-items: center;
+  gap: 12px;
+}
+
+.skeletonTag {
+  width: 72px;
+  height: 34px;
+  border-radius: 6px;
+  background: #e2e2e2;
+}
+
+.tagShort {
+  width: 58px;
+}
+
+.tagSmall {
+  width: 48px;
+}
+
+.skeletonGuru {
+  width: 90px;
+  height: 22px;
+  margin-left: auto;
+  border-radius: 4px;
+}
+
+.skeletonDescription {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.descriptionLine {
+  width: 100%;
+  height: 21px;
+}
+
+.descriptionShort {
+  width: 88%;
+}
+
+.descriptionLast {
+  width: 70%;
+}
+
+/* Animations */
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+  .skeletonGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 34px 18px;
+  }
+}
+
+@media (max-width: 560px) {
+  .page {
+    min-height: 420px;
+    padding: 24px 16px;
+  }
+
+  .skeletonGrid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .skeletonPreview {
+    padding: 12px 12px 0;
+  }
+
+  .skeletonImage {
+    aspect-ratio: 1.55;
+  }
+
+  .skeletonBadges {
+    top: 16px;
+    right: 18px;
+    gap: 7px;
+  }
+
+  .skeletonBadge {
+    width: 82px;
+    height: 28px;
+  }
+
+  .productBadge {
+    width: 100px;
+  }
+
+  .skeletonContent {
+    padding: 24px 20px 30px;
+  }
+
+  .skeletonMeta {
+    gap: 8px;
+  }
+
+  .skeletonTag {
+    width: 55px;
+  }
+
+  .tagShort {
+    width: 48px;
+  }
+
+  .tagSmall {
+    width: 40px;
+  }
+
+  .skeletonGuru {
+    width: 62px;
+  }
+
+  .emptyState {
+    min-height: 300px;
+    margin: 20px auto;
+    padding: 36px 22px;
+  }
+
+  .description {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeletonCard,
+  .skeletonBlock::after {
+    animation: none;
+  }
+
+  .retryButton,
+  .buttonIcon {
+    transition: none;
+  }
+}
