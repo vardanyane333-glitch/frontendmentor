@@ -273,6 +273,231 @@
   width: 100%;
 }
 
+.container_index3 {
+  background: #fafafa;
+  color: #171717;
+  padding: 28px clamp(24px, 10.3vw, 198px) 80px;
+  width: 100%;
+}
+
+.includedSection,
+.testimonialGrid {
+  margin: 0 auto;
+  max-width: 1500px;
+}
+
+.includedSection > h1 {
+  font-size: clamp(28px, 2vw, 38px);
+  font-weight: 500;
+  margin: 0 0 70px;
+}
+
+.benefitGrid {
+  display: grid;
+  gap: 36px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.benefitCard {
+  background: #fff;
+  border: 1px solid #e1e1e1;
+  border-radius: 20px;
+  padding: 36px 38px 38px;
+  transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.benefitCard:hover {
+  box-shadow: 0 12px 30px rgb(22 34 66 / 8%);
+  transform: translateY(-3px);
+}
+
+.benefitIcon {
+  align-items: center;
+  background: #e4e9fc;
+  border-radius: 10px;
+  color: #4058a4;
+  display: flex;
+  height: 90px;
+  justify-content: center;
+  margin-bottom: 25px;
+  width: 90px;
+}
+
+.benefitIcon svg {
+  height: 46px;
+  width: 46px;
+}
+
+.benefitCard h2 {
+  font-size: clamp(22px, 1.65vw, 30px);
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 0 0 20px;
+}
+
+.benefitCard p {
+  color: #737373;
+  font-size: clamp(16px, 1.2vw, 22px);
+  line-height: 1.55;
+  margin: 0;
+}
+
+.testimonialGrid {
+  display: grid;
+  gap: 36px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 70px;
+}
+
+.testimonialCard {
+  background: #fff;
+  border: 1px solid #e1e1e1;
+  border-radius: 20px;
+  box-shadow: 0 2px 3px rgb(0 0 0 / 8%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0;
+  min-height: 300px;
+  padding: 36px 38px;
+}
+
+.testimonialCard blockquote {
+  font-size: clamp(18px, 1.4vw, 25px);
+  line-height: 1.6;
+  margin: 0 0 42px;
+}
+
+.testimonialCard figcaption {
+  align-items: center;
+  display: flex;
+  gap: 18px;
+}
+
+.testimonialCard figcaption img {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  height: 64px;
+  object-fit: cover;
+  width: 64px;
+}
+
+.testimonialAuthor {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.testimonialAuthor strong {
+  color: #4058a4;
+  font-size: 19px;
+}
+
+.testimonialAuthor > span {
+  color: #737373;
+  font-size: 16px;
+}
+
+.quoteMark {
+  color: #e1e8ff;
+  font-family: Georgia, serif;
+  font-size: 100px;
+  font-weight: 700;
+  height: 66px;
+  line-height: 1;
+  margin-left: auto;
+}
+
+@media (max-width: 900px) {
+  .container_index3 {
+    padding: 42px 6% 64px;
+  }
+
+  .includedSection > h1 {
+    margin-bottom: 42px;
+  }
+
+  .benefitGrid,
+  .testimonialGrid {
+    gap: 22px;
+  }
+
+  .benefitCard,
+  .testimonialCard {
+    padding: 28px;
+  }
+
+  .benefitIcon {
+    height: 72px;
+    margin-bottom: 20px;
+    width: 72px;
+  }
+
+  .benefitIcon svg {
+    height: 38px;
+    width: 38px;
+  }
+}
+
+@media (max-width: 620px) {
+  .container_index3 {
+    padding: 34px 20px 48px;
+  }
+
+  .includedSection > h1 {
+    font-size: 27px;
+    margin-bottom: 28px;
+  }
+
+  .benefitGrid,
+  .testimonialGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .benefitCard {
+    border-radius: 16px;
+    padding: 24px;
+  }
+
+  .benefitCard h2 {
+    font-size: 21px;
+  }
+
+  .benefitCard p {
+    font-size: 16px;
+  }
+
+  .testimonialGrid {
+    margin-top: 44px;
+  }
+
+  .testimonialCard {
+    border-radius: 16px;
+    min-height: 0;
+    padding: 24px;
+  }
+
+  .testimonialCard blockquote {
+    font-size: 17px;
+    margin-bottom: 28px;
+  }
+
+  .testimonialCard figcaption img {
+    height: 52px;
+    width: 52px;
+  }
+
+  .quoteMark {
+    font-size: 76px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .benefitCard {
+    transition: none;
+  }
+}
+
 @media (max-width: 900px) {
   .container_index2 {
     padding: 48px 6% 72px;
@@ -356,7 +581,6 @@
   }
 }
 
-/* index3 */
 
 @media (max-width: 900px) {
   .container_index2 {
@@ -384,7 +608,7 @@
 
   .featureVisual,
   .featureReverse .featureVisual {
-    order: 1;
+    order: 1;   
   }
 
   .featureCopy h2 {
