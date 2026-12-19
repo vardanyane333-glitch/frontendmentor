@@ -1,0 +1,605 @@
+/* global2.module.css */
+.container_index4 {
+  background: #fafafa;
+  color: #171717;
+  padding: 22px 24px 70px;
+  width: 100%;
+}
+
+.pricingSection {
+  margin: 0 auto;
+  max-width: 1000px;
+  text-align: center;
+}
+
+.pricingSection > h1 {
+  font-size: clamp(32px, 3vw, 52px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 48px;
+}
+
+.audienceToggle,
+.billingToggle {
+  align-items: center;
+  background: #fff;
+  border: 1px solid #e1e1e1;
+  border-radius: 999px;
+  display: flex;
+  margin: 0 auto;
+  padding: 6px;
+  width: fit-content;
+}
+
+.audienceToggle {
+  margin-bottom: 42px;
+}
+
+.audienceToggle button,
+.billingToggle button {
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  color: #111;
+  cursor: pointer;
+  font: italic 800 16px Arial, Helvetica, sans-serif;
+  min-height: 56px;
+  padding: 0 34px;
+  text-transform: uppercase;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.audienceToggle button:hover,
+.billingToggle button:hover {
+  color: #4058a4;
+}
+
+.audienceToggle button.toggleActive,
+.billingToggle button.billingActive {
+  background: #4058a4;
+  color: #fff;
+}
+
+.billingToggle {
+  display: none;
+}
+
+.priceGrid {
+  align-items: stretch;
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0 auto;
+  max-width: 1000px;
+  text-align: left;
+}
+
+.priceCard {
+  background: #fff;
+  border: 1px solid #e1e1e1;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.priceCard.bestValue {
+  border: 2px solid #4058a4;
+}
+
+.bestValueLabel {
+  align-items: center;
+  background: #4058a4;
+  color: #fff;
+  display: flex;
+  font: italic 800 16px Arial, Helvetica, sans-serif;
+  height: 48px;
+  justify-content: center;
+  text-transform: uppercase;
+}
+
+.priceCardBody {
+  padding: 26px 18px 22px;
+}
+
+.priceCard h3 {
+  font-size: 24px;
+  font-weight: 400;
+  margin: 4px 0 30px;
+  text-align: center;
+}
+
+.oldPrice {
+  color: #c4c4c4;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 14px;
+  text-align: center;
+  text-decoration: line-through;
+}
+
+.price,
+.teamPrice {
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.1;
+  margin: 0 0 22px;
+  text-align: center;
+}
+
+.price span {
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.teamPrice {
+  font-size: 32px;
+  margin-top: 37px;
+}
+
+.billingNote {
+  color: #737373;
+  font-size: 17px;
+  margin: 0 0 10px;
+  min-height: 24px;
+  text-align: center;
+}
+
+.discount {
+  align-items: center;
+  background: #f0f3ff;
+  border: 1px solid #cbd5ff;
+  border-radius: 10px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 8px 0 26px;
+  min-height: 60px;
+  padding: 8px;
+  white-space: nowrap;
+}
+
+.countryCode {
+  font-size: 14px;
+}
+
+.discount strong,
+.discount b {
+  font-size: 17px;
+}
+
+.discount b {
+  color: #4058a4;
+}
+
+.applied {
+  background: #d7f8e6;
+  border-radius: 5px;
+  color: #078344;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 5px 10px;
+}
+
+.teamDiscount {
+  color: #737373;
+  font-size: 15px;
+  white-space: normal;
+}
+
+.upgradeButton {
+  align-items: center;
+  background: #ed174c;
+  border-radius: 999px;
+  color: #fff;
+  display: flex;
+  font: italic 800 18px Arial, Helvetica, sans-serif;
+  justify-content: center;
+  min-height: 62px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.upgradeButton:hover {
+  background: #c8103d;
+  transform: translateY(-2px);
+}
+
+.planFeatures {
+  display: grid;
+  gap: 22px;
+  list-style: none;
+  margin: 26px 0 0;
+  padding: 0;
+}
+
+.planFeatures li {
+  align-items: flex-start;
+  display: flex;
+  font-size: 17px;
+  gap: 14px;
+  line-height: 1.4;
+}
+
+.emphasizedFeature {
+  font-weight: 700;
+}
+
+.checkIcon {
+  align-items: center;
+  background: #4058a4;
+  border-radius: 50%;
+  color: #fff;
+  display: inline-flex;
+  flex: 0 0 27px;
+  font-size: 16px;
+  font-weight: 700;
+  height: 27px;
+  justify-content: center;
+  line-height: 1;
+  width: 27px;
+}
+
+.freeProButton {
+  align-items: center;
+  border: 2px solid #4058a4;
+  border-radius: 999px;
+  color: #4058a4;
+  display: flex;
+  font: italic 800 18px Arial, Helvetica, sans-serif;
+  gap: 16px;
+  justify-content: center;
+  margin: 48px auto 50px;
+  min-height: 64px;
+  padding: 0 30px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background-color 160ms ease, color 160ms ease;
+  width: fit-content;
+}
+
+.freeProButton:hover {
+  background: #4058a4;
+  color: #fff;
+}
+
+.freeProButton svg {
+  height: 24px;
+  width: 24px;
+}
+
+.paymentMethods {
+  align-items: center;
+  background: #f1f2f4;
+  border-radius: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 650px;
+  min-height: 120px;
+  padding: 20px;
+}
+
+.paymentMethods > span {
+  align-items: center;
+  background: #fff;
+  display: inline-flex;
+  height: 48px;
+  justify-content: center;
+  min-width: 72px;
+  padding: 5px 9px;
+}
+
+.visa,
+.paypal {
+  color: #155aa8;
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 800;
+}
+
+.mastercard,
+.maestro {
+  color: #333;
+  font-size: 10px;
+  font-weight: 700;
+  position: relative;
+}
+
+.mastercard i,
+.maestro i {
+  background: #eb001b;
+  border-radius: 50%;
+  height: 23px;
+  margin-right: -8px;
+  opacity: .9;
+  width: 23px;
+}
+
+.mastercard i::after,
+.maestro i::after {
+  background: #f79e1b;
+  border-radius: 50%;
+  content: "";
+  display: block;
+  height: 23px;
+  margin-left: 13px;
+  width: 23px;
+}
+
+.amex {
+  color: #0876a8;
+  font-size: 9px;
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.googlePay {
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  color: #444;
+  font-size: 14px;
+}
+
+.googlePay b {
+  color: #4285f4;
+  font-size: 17px;
+  margin-right: 4px;
+}
+
+/* global2.module.css */
+.container_index5 {
+  background: #fafafa;
+  color: #171717;
+  margin: 0 auto;
+  max-width: 1280px;
+  padding: 28px clamp(20px, 3.3vw, 42px) 36px;
+  width: 100%;
+}
+
+.testimonialGrid5 {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.testimonialCard5 {
+  background: #fff;
+  border: 1px solid #dedede;
+  border-radius: 12px;
+  box-shadow: 0 2px 2px rgb(0 0 0 / 8%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0;
+  min-height: 200px;
+  padding: 24px 20px 18px;
+  transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.testimonialCard5:hover {
+  box-shadow: 0 8px 20px rgb(0 0 0 / 9%);
+  transform: translateY(-2px);
+}
+
+.testimonialCard5 blockquote {
+  font-size: 15px;
+  line-height: 1.55;
+  margin: 0 0 24px;
+}
+
+.testimonialCard5 figcaption {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+}
+
+.testimonialCard5 figcaption img {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  height: 42px;
+  object-fit: cover;
+  width: 42px;
+}
+
+.authorInfo5 {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.authorInfo5 strong {
+  color: #4058a4;
+  font-size: 13px;
+}
+
+.authorInfo5 > span {
+  color: #737373;
+  font-size: 11px;
+}
+
+.quoteMark5 {
+  color: #e1e8ff;
+  font-family: Georgia, serif;
+  font-size: 60px;
+  font-weight: 700;
+  height: 42px;
+  line-height: 1;
+  margin-left: auto;
+}
+
+.businessSection5 {
+  align-items: center;
+  display: grid;
+  gap: clamp(48px, 10vw, 120px);
+  grid-template-columns: minmax(180px, 220px) minmax(0, 1fr);
+  margin: 48px 0 62px;
+  padding: 0;
+}
+
+.businessImages5 {
+  min-height: 200px;
+  position: relative;
+}
+
+.forestImage5 {
+  border-radius: 8px;
+  display: block;
+  height: 200px;
+  object-fit: cover;
+  width: 220px;
+}
+
+.ecologiLogo5 {
+  border-radius: 8px;
+  bottom: -30px;
+  height: 100px;
+  object-fit: cover;
+  position: absolute;
+  right: -40px;
+  width: 125px;
+}
+
+.businessCopy5 h2 {
+  font-size: clamp(23px, 2vw, 30px);
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 0 0 18px;
+}
+
+.businessCopy5 p {
+  color: #737373;
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0;
+  max-width: 670px;
+}
+
+@media (max-width: 700px) {
+  .container_index5 {
+    padding: 24px 18px 32px;
+  }
+
+  .testimonialGrid5 {
+    gap: 14px;
+    grid-template-columns: 1fr;
+  }
+
+  .testimonialCard5 {
+    min-height: 170px;
+    padding: 20px 18px 16px;
+  }
+
+  .businessSection5 {
+    gap: 40px;
+    grid-template-columns: 1fr;
+    margin: 44px 0 54px;
+  }
+
+  .businessImages5 {
+    margin: 0 auto;
+    width: min(100%, 300px);
+  }
+
+  .forestImage5 {
+    height: 210px;
+    width: 240px;
+  }
+
+  .ecologiLogo5 {
+    right: 0;
+  }
+
+  .businessCopy5 h2 {
+    font-size: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonialCard5 {
+    transition: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .container_index3 {
+    padding: 34px 18px 52px;
+  }
+
+  .pricingSection > h1 {
+    margin-bottom: 32px;
+  }
+
+  .audienceToggle {
+    margin-bottom: 28px;
+  }
+
+  .audienceToggle button {
+    font-size: 13px;
+    min-height: 48px;
+    padding: 0 18px;
+  }
+
+  .priceGrid {
+    gap: 18px;
+    grid-template-columns: 1fr;
+    max-width: 480px;
+  }
+
+  .priceCardBody {
+    padding: 24px 18px;
+  }
+
+  .discount {
+    gap: 7px;
+  }
+
+  .discount strong,
+  .discount b {
+    font-size: 14px;
+  }
+
+  .freeProButton {
+    font-size: 15px;
+    margin: 34px auto;
+    min-height: 56px;
+  }
+
+  .paymentMethods {
+    gap: 10px;
+    padding: 16px 10px;
+  }
+}
+
+@media (max-width: 380px) {
+  .priceCardBody {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .discount {
+    gap: 5px;
+    white-space: normal;
+  }
+
+  .discount strong,
+  .discount b {
+    font-size: 12px;
+  }
+
+  .applied {
+    font-size: 12px;
+    padding: 4px 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .audienceToggle button,
+  .billingToggle button,
+  .upgradeButton,
+  .freeProButton {
+    transition: none;
+  }
+}

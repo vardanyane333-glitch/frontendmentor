@@ -1,0 +1,230 @@
+
+/* global3.module.css */
+.container_index4 {
+  background: #fafafa;
+  color: #171717;
+  padding: 64px 24px 32px;
+  width: 100%;
+}
+
+.faqSection {
+  margin: 0 auto;
+  max-width: 700px;
+}
+
+.faqSection > h1 {
+  font-size: clamp(24px, 2vw, 32px);
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 0 0 32px;
+  text-align: center;
+}
+
+.faqList {
+  display: grid;
+  gap: 10px;
+}
+
+.faqItem {
+  background: #fff;
+  border: 1px solid #dedede;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.faqQuestionHeading {
+  margin: 0;
+}
+
+.faqQuestion {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: #171717;
+  cursor: pointer;
+  display: flex;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  justify-content: space-between;
+  min-height: 54px;
+  padding: 12px 18px;
+  text-align: left;
+  width: 100%;
+}
+
+.faqQuestion:hover {
+  color: #4058a4;
+}
+
+.faqQuestion:focus-visible,
+.proCtaButton:focus-visible {
+  outline: 3px solid #4058a4;
+  outline-offset: 3px;
+  position: relative;
+  z-index: 1;
+}
+
+.faqIcon {
+  flex: 0 0 20px;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1;
+  margin-left: 16px;
+  text-align: center;
+}
+
+.faqAnswer {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 220ms ease, opacity 180ms ease;
+}
+
+.faqAnswerOpen {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.faqAnswerInner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.faqAnswerInner p {
+  border-top: 1px solid #ededed;
+  color: #737373;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 14px 18px 18px;
+}
+
+.proCta {
+  align-items: center;
+  background: #f1f2f5;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  margin: 76px auto 0;
+  max-width: 750px;
+  min-height: 250px;
+  overflow: hidden;
+  padding: 44px 28px;
+  position: relative;
+  text-align: center;
+}
+
+.proCtaContent {
+  max-width: 520px;
+  position: relative;
+  z-index: 1;
+}
+
+.proCtaContent h2 {
+  font-size: clamp(22px, 2vw, 28px);
+  font-weight: 500;
+  line-height: 1.25;
+  margin: 0 0 20px;
+}
+
+.proCtaContent p {
+  color: #737373;
+  font-size: 15px;
+  line-height: 1.55;
+  margin: 0 auto 24px;
+}
+
+.proCtaButton {
+  align-items: center;
+  background: #ed174c;
+  border-radius: 999px;
+  color: #fff;
+  display: inline-flex;
+  font: italic 800 13px Arial, Helvetica, sans-serif;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 26px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.proCtaButton:hover {
+  background: #c8103d;
+  transform: translateY(-2px);
+}
+
+.ctaCorner {
+  border-left: 4px solid #ffc9cc;
+  border-bottom: 4px solid #ffc9cc;
+  height: 42px;
+  position: absolute;
+  right: 15%;
+  top: 0;
+  width: 18px;
+}
+
+.ctaWave {
+  background: #ffc9cc;
+  height: 14px;
+  left: 0;
+  position: absolute;
+  top: 52%;
+  width: 108px;
+  clip-path: polygon(0 60%, 10% 0, 20% 60%, 30% 0, 40% 60%, 50% 0, 60% 60%, 70% 0, 80% 60%, 90% 0, 100% 60%, 100% 80%, 90% 20%, 80% 80%, 70% 20%, 60% 80%, 50% 20%, 40% 80%, 30% 20%, 20% 80%, 10% 20%, 0 80%);
+}
+
+.ctaDots {
+  background-image: radial-gradient(#54bfd0 3px, transparent 3.5px);
+  background-size: 10px 10px;
+  bottom: 0;
+  height: 48px;
+  position: absolute;
+  right: 0;
+  width: 28px;
+}
+
+@media (max-width: 600px) {
+  .container_index4 {
+    padding: 44px 18px 28px;
+  }
+
+  .faqSection > h1 {
+    margin-bottom: 24px;
+  }
+
+  .faqQuestion {
+    font-size: 14px;
+    min-height: 52px;
+    padding: 12px 14px;
+  }
+
+  .faqAnswerInner p {
+    font-size: 14px;
+    padding: 12px 14px 16px;
+  }
+
+  .proCta {
+    margin-top: 52px;
+    min-height: 230px;
+    padding: 38px 22px;
+  }
+
+  .ctaWave {
+    opacity: 0.65;
+    top: 15px;
+    width: 75px;
+  }
+
+  .proCtaContent p {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faqAnswer,
+  .proCtaButton {
+    transition: none;
+  }
+}
